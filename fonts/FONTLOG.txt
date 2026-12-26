@@ -1,0 +1,51 @@
+FONTLOG untuk font BilangbilangFamily 
+
+Berkas ini menyediakan informasi rinci mengenai perangkat lunak font BilangbilangFamily.
+Informasi ini harus didistribusikan bersama berkas font BilangbilangFamily maupun karya turunannya.
+
+Informasi Dasar
+
+BilangbilangFamily merupakan font berbasis ANSI yang mendukung bahasa-bahasa Nusantara dengan menggunakan slot Unicode Latin untuk ditempati glif aksara daerah.
+
+Dokumentasi dapat Anda temukan di:
+instagram.com/writingtradition.id
+bit.ly/Font_MenulisTradisi
+
+Untuk berkontribusi dalam proyek ini sila hubungi
+ridwanmaul768@gmail.com
+writingtradition.id@gmail.com
+
+Changelog
+
+24 Jan 2023 (Ridwan Maulana)BilangbilangFamily versi 1.0.4
+- Rilis ulang dalam lisensi Open Font
+
+Mengetahui,
+
+Bila Anda membuat modifikasi atas berkas font ini, tambahkanlah nama Anda (N), surel (E), Website (jika ada) (W), dan deskripsi (D). Daftar ini disusun berdasarkan alfabet.
+
+N: Ridwan Maulana
+E: ridwanmaul768@gmail.com
+W: writingtradition.blogspot.com
+D: Pencipta & pendesain glif awal
+
+Writing Tradition Project adalah proyek penyediaan font aksara-aksara Nusantara yang masih minim pengembangan.
+
+---------------------------------------------------------------------------
+Catatan Versi Modifikasi: Elong Maliung
+
+Elong Maliung adalah Versi Modifikasi dari BilangbilangFamily (BilangBilang-Regular 1.0.4)
+di atas, dibuat untuk situs https://aksara.terus.in/bilang/. Karena "Bilangbilang" adalah
+Reserved Font Name, versi ini memakai nama Elong Maliung.
+
+26 Des 2026 (Mahesa Muhammad Elba) Elong Maliung versi 1.0
+- Glif dipindah dari slot huruf Latin ke kode Unicode Bugis (Lontara) U+1A00–U+1A1E,
+  sehingga teks Bilang-bilang memakai ejaan dan kode Lontara
+- Slot huruf Latin dan fitur frac/clig font asli dibuang
+- Ditambah jangkar GPOS (mark-to-base) agar tanda i, u, dan e pepet tepat di tengah huruf
+- Ditambah tanda akhir bagian (U+1A1F) dan lingkaran putus-putus (U+25CC)
+- Skala em diubah dari 2048 ke 1000
+
+N: Mahesa Muhammad Elba
+W: https://aksara.terus.in/bilang/
+D: Pengodean Unicode Bugis dan penempatan tanda vokal (Elong Maliung)
