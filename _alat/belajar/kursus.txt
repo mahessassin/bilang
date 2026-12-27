@@ -1,0 +1,22 @@
+slug: bilang
+nama: Bilang-bilang
+sebut: Bilang-bilang
+lang: bug-x-bilang
+menu_anchor: pappaseng
+menu_nama: Pappaseng
+kredit: Bilang-bilang ditampilkan dengan font <a href="NAIK/fonts/ElongMaliung-Regular.ttf">Elong Maliung</a>, turunan font Bilangbilang karya Ridwan Maulana (SIL Open Font License 1.1), dengan kode Unicode Bugis.
+kicker: bilang
+kicker_pelajaran: ka ga nga
+h1: Belajar <i>Bilang-bilang</i>
+lead: Sandi Lontara Bugis yang hurufnya diambil dari angka Arab. Dari mengenal <i>ka ga nga</i> sampai membaca <i>Taro ada taro gau</i>.
+judul: Belajar Lontara Bilang-bilang dari Dasar: Huruf, Tanda Vokal, dan Latihan Gratis
+deskripsi: Belajar membaca dan menulis Lontara Bilang-bilang, sandi aksara Bugis dari angka Arab: huruf dan nilai abjadnya, tanda vokal, huruf sengau, sampai membaca pappaseng Taro ada taro gau. {N} pelajaran gratis dengan contoh dan latihan interaktif.
+og_desk: Pelajaran gratis Lontara Bilang-bilang, sandi aksara Bugis, dengan contoh dan latihan interaktif.
+kursus_desk: Pelajaran gratis membaca dan menulis Lontara Bilang-bilang: huruf dari angka Arab, tanda vokal, huruf sengau, konsonan akhir yang tidak ditulis, sampai membaca pappaseng Bugis, dengan latihan interaktif.
+=== isi
+    <p><b>Lontara Bilang-bilang</b> adalah sandi dari aksara <a href="../../lontara/">Lontara</a> Bugis. Hurufnya diganti bentuk <b>angka Arab Timur</b> menurut nilai abjad huruf Arab yang bunyinya sama, sedangkan tanda vokal tetap tanda Lontara. Sandi ini dipakai dalam sastra Bugis, misalnya untuk <i>basa to bakke'</i> (permainan kata) dan <i>élong maliung bettuanna</i> (puisi bermakna tersembunyi).</p>
+    <p>Aturan ejaannya sama dengan Lontara: setiap huruf berbunyi <i>a</i>, bunyi lain dibentuk dengan <b>tanda vokal</b>, dan konsonan di akhir suku kata <b>tidak ditulis</b>.</p>
+    <div class="catatan">
+      <p><b>Sudah bisa Lontara?</b> Pelajaran 2 dan 3 akan terasa akrab. Yang baru hanya bentuk hurufnya.</p>
+      <p><b>Tentang font.</b> Bilang-bilang belum ada di Unicode, jadi situs ini memakai kode Unicode Bugis. Font Elong Maliung menampilkan kode itu dengan bentuk Bilang-bilang. Di tempat lain, teks yang disalin tampil sebagai aksara Lontara.</p>
+    </div>

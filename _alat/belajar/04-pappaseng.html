@@ -1,0 +1,46 @@
+slug: pappaseng
+nama: Pappaseng
+label: taro ada
+nama_panjang: Pappaseng: Taro ada taro gau, Sipakatau, Sipakalebbi, Sipakainge
+judul: Membaca Bilang-bilang: Pappaseng Taro Ada Taro Gau dan Sipakatau
+deskripsi: Pelajaran 4 belajar Bilang-bilang: membaca pappaseng Taro ada taro gau, Sipakatau, Sipakalebbi, Sipakainge, dan nama sastra Bugis dalam Bilang-bilang, dengan latihan interaktif. Gratis.
+ajarkan: Membaca kata dan ungkapan dalam Bilang-bilang
+ringkas: Semua yang sudah dipelajari dipakai untuk membaca pappaseng, pesan leluhur Bugis.
+h1: Pappaseng
+lead: Sekarang kamu sudah mengenal huruf, tanda vokal, dan huruf sengau. Saatnya membaca pappaseng, pesan leluhur Bugis, dalam aksaranya sendiri.
+=== isi
+  <section>
+    <h2>Pappaseng dan sastra Bugis</h2>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Artinya</th></tr></thead>
+      <tbody>
+        <tr><td><i>Taro ada taro gau</i></td><td class="aks" data-aks="Taro ada taro gau"></td><td></td></tr>
+        <tr><td><i>Sipakatau</i></td><td class="aks" data-aks="Sipakatau"></td><td></td></tr>
+        <tr><td><i>Sipakalebbi</i></td><td class="aks" data-aks="Sipakalebbi"></td><td></td></tr>
+        <tr><td><i>Sipakainge</i></td><td class="aks" data-aks="Sipakainge"></td><td></td></tr>
+        <tr><td><i>Élong maliung bettuanna</i></td><td class="aks" data-aks="Élong maliung bettuanna"></td><td></td></tr>
+        <tr><td><i>Basa to bakke'</i></td><td class="aks" data-aks="Basa to bakke'"></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p><i>Pappaseng</i> adalah pesan leluhur Bugis. Perhatikan <i>sipakalebbi</i>: <i>b</i> pertama di akhir suku kata, jadi tidak ditulis.</p></div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>1 · Baca tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="arti"><div class="latihan-kepala"><h3>2 · Apa artinya?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Selesai!</b> Kamu sudah mengenal semua bagian Bilang-bilang. Sekarang tulis namamu sendiri, lalu jadikan gambar.</p>
+      <a class="tombol" href="../../#alat">Buka alat alih aksara →</a>
+    </div>
+  </section>
+=== skrip
+  const FRASA = [["Taro ada taro gau", "kata sejalan dengan perbuatan"], ["Sipakatau", "saling memanusiakan"], ["Sipakalebbi", "saling memuliakan"], ["Sipakainge", "saling mengingatkan"], ["Élong maliung bettuanna", "puisi yang dalam maknanya"], ["Basa to bakke'", "permainan kata yang harus ditebak"]];
+  const ubah = kit.ubahVokal(['a', 'i', 'u', 'e', 'o']);
+  kit.kata(document.getElementById('baca'), FRASA, { ubah });
+  kit.arti(document.getElementById('arti'), FRASA, { jumlah: 5 });
+  kit.kata(document.getElementById('tulis'), FRASA, { mode: 'tulis', ubah });
